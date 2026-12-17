@@ -10,7 +10,7 @@ I’m a **senior AI and software engineer** with 7+ years of experience building
 I co-founded the AI team, set its technical direction and lead projects from customer requirements through commissioning. I’m now applying my experience in perception and real-time software to **robot learning and control**, working with a physical robot arm and a simulated humanoid.
 
 **Selected results**  
-**40+** production systems · **€150k+** in software savings · **Up to 30×** faster CPU inference · Deployment preparation cut from **about two days to two hours**
+**40+** production systems · **€150k+** in licensing costs avoided · **Up to 30×** faster CPU inference · Deployment preparation cut from **about two days to two hours**
 
 ## Robotics & physical AI
 
@@ -35,11 +35,10 @@ I co-founded the AI team, set its technical direction and lead projects from cus
 
 **Software Engineer** | Jun 2020 – Dec 2023
 
-- Designed and delivered **40+ on-premises systems** for 24/7 operation, including distributed, multi-station applications with **up to seven cameras**. Coordinated threads and asynchronous processing to meet tight machine cycle deadlines.
-- Reduced heap allocations in critical C# paths using appropriate data structures, including `struct` and `ref struct`. Optimized memory use and runtime management for sub-50 ms CPU inference.
+- Designed and delivered **40+ industrial systems** for 24/7 operation, from standalone applications to distributed, multi-station systems. Used the latest .NET releases and wrote modular C# code that other engineers could maintain and extend.
 - Developed Imago’s first deep learning vision algorithms in Python and brought preprocessing, inference and postprocessing into .NET using ONNX Runtime, OpenVINO and PaddleOCR.
 - Designed a modular framework using SOLID principles, inheritance and polymorphism. Imago adopted it as its AI vision standard in 2023. Engineers can now integrate an inspection with **one line of project-specific code**.
-- Removed a third-party vision library dependency, saving **over €150,000** across deployed systems.
+- Integrated my AI vision framework into the production software. Reusing it across installations at no additional license cost saved Imago **over €150,000 in licensing fees for third-party vision libraries**.
 
 ### Independent contractor | Computer Vision Engineer
 *Brescia, Italy · 2023 – 2024*
