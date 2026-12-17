@@ -11,7 +11,7 @@ I’m a **senior software engineer** with 7+ years of experience in industrial a
 I co-founded the AI team, set its technical direction and lead projects from customer requirements through commissioning. My current focus is **Physical AI**. I’ve trained a physical robot arm to pick and place objects and a simulated humanoid to walk.
 
 **Selected results**  
-**40+** production systems · **€150k+** in licensing costs avoided · **Up to 30×** faster CPU inference · Deployment preparation cut from **about two days to two hours**
+**5x average throughput** | **Up to 30x faster CPU inference** | **40+ production deployments** | **EUR 150k+ in license savings** | **mAP@50 > 0.95** after quantization | Deployment time reduced from **about two days to two hours**
 
 ## Robotics & physical AI
 
@@ -23,29 +23,33 @@ I co-founded the AI team, set its technical direction and lead projects from cus
 ## Professional experience
 
 ### Imago S.r.l. | Brescia, Italy
+_Computer vision software company serving industrial and biomedical manufacturing_
 
 **Senior AI Engineer** | Jan 2024 – Present
 
 - Set R&D priorities, software architecture and deployment standards for the AI team. Led research on physical AI and LLMs. Mentored two junior engineers and advised three senior engineers on inference and .NET performance.
-- Cut YOLO latency from **90–100 ms to 3–4 ms per frame** on an Intel CPU. Rewrote the .NET backend around OpenVINO INT8, compiling models once, reusing inference requests and optimizing image-to-tensor conversion.
-- Increased average throughput from **8 to 40 FPS** on industrial CPUs, eliminating GPUs in several installations. Lightweight models reached 200 FPS. Preserved **mAP@50 above 0.95** after quantization on defect detection tasks.
-- Developed models from image acquisition and labeling to augmentation, training and evaluation. Built a guided CLI so engineers without ML expertise could train, validate, export and quantize models in a single workflow.
+- Cut inference latency from **90–100 ms to 3–4 ms per frame** on an Intel CPU, achieving **up to a 30x speedup**. Migrated from ONNX Runtime to OpenVINO with INT8 quantization and rewrote the .NET backend to compile models once, reuse inference requests and optimize image-to-tensor conversion.
+- Increased average throughput **5x, from 8 to 40 FPS**, on industrial Intel CPUs, eliminating the need for GPUs in several installations. Lightweight models reached 200 FPS. Preserved **mAP@50 above 0.95** after quantization on defect detection tasks.
+- Developed models from image acquisition and labeling to augmentation, training and evaluation. Built a guided CLI so engineers without ML expertise could train, validate, export and quantize models in a single workflow, cutting deployment time from about two days to two hours.
 - Built an **NVIDIA Jetson Orin NX** inspection system with YOLO and TensorRT FP16. Separated continuous analysis at approximately 41 FPS from PLC-triggered inspection windows and issued reject signals before publishing results.
 - Developed **AimTraceVision**, a commercial C#/.NET product combining YOLO detection and SORT tracking for real-time counting.
 - Served as technical lead and account manager across manufacturing and biomedical projects, coordinating customer requirements, hardware vendors, scheduling, on-site commissioning and post-sales support.
 
 **Software Engineer** | Jun 2020 – Dec 2023
 
-- Designed and delivered **40+ industrial systems** for 24/7 operation, from standalone applications to distributed, multi-station systems. Used the latest .NET releases and wrote modular C# code that other engineers could maintain and extend.
-- Developed Imago’s first deep learning vision algorithms in Python and brought preprocessing, inference and postprocessing into .NET using ONNX Runtime, OpenVINO and PaddleOCR.
-- Designed a modular framework using SOLID principles, inheritance and polymorphism. Imago adopted it as its AI vision standard in 2023. Engineers can now integrate an inspection with **one line of project-specific code**.
+- Designed and delivered **40+ industrial systems** for 24/7 operation under strict latency and reliability requirements, from standalone applications to distributed, multi-station systems. Used the latest .NET releases and wrote modular C# code that other engineers could maintain and extend.
+- Developed Imago’s first AI-based computer vision algorithms in Python, then manually ported the full pipeline to C#/.NET for production. Implemented preprocessing, inference and post-processing with native integrations for ONNX Runtime, OpenVINO and PaddleOCR.
+- Designed a modular framework using SOLID principles, inheritance and polymorphism. Engineers can integrate a new AI inspection with **one line of project-specific code**.
+- The framework has powered **every AI-based machine vision system Imago has sold since 2023**.
+- Built the .NET software behind **25+ industrial AI applications** that the previous machine vision stack could not support.
 - Replaced a licensed third-party vision library with the framework I developed, saving **over €150,000 in license fees** across deployed systems.
 
 ### Independent contractor | Computer Vision Engineer
 *Brescia, Italy · 2023 – 2024*
 
 - Designed, tested and delivered an embedded counting system as the sole engineer. An equipment manufacturer acquired the product and adopted it across its product lines.
-- Selected the camera, labeled the dataset and fine-tuned YOLO. Achieved **30 FPS on NVIDIA Jetson Orin Nano** using asynchronous Python, SORT/DeepSORT and TensorRT.
+- Personally handled the full model lifecycle, from hardware selection and custom dataset labeling to model training and fine-tuning.
+- Built an asynchronous Python core with YOLO detection (PyTorch) and SORT/DeepSORT tracking. Optimized inference with TensorRT on **NVIDIA Jetson Orin Nano**, achieving **30 FPS and 99% accuracy** in production.
 - Served counts to PLCs over Modbus TCP/RTU and implemented logging, automatic startup and crash recovery for unattended 24/7 operation.
 
 ### Turboden S.p.A. | Software Engineer
@@ -57,7 +61,7 @@ Developed C# automation tools and a Blazor/Azure platform for internal workflows
 
 - **Software engineering** — Python, C#, .NET, ASP.NET Core, SQL, distributed systems, concurrency, memory optimization.
 - **Computer vision** — PyTorch, TensorFlow, OpenCV, YOLO, classification, object detection, instance segmentation, tracking, OCR, anomaly detection (PaDiM, autoencoders).
-- **Robotics** — MuJoCo, mjlab, LeRobot, PPO, imitation learning (ACT), inverse kinematics, PD control, DDS.
+- **Robotics** — MuJoCo, mjlab, Hugging Face LeRobot, reinforcement learning (PPO), imitation learning (ACT), inverse kinematics, PD control, DDS.
 - **Edge AI & MLOps** — ONNX Runtime, OpenVINO, TensorRT, INT8/FP16, Jetson, Git, DVC, Docker, CI/CD, model versioning, Modbus, OPC UA.
 
 ## Computer vision & multimodal AI projects
