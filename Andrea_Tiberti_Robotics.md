@@ -1,13 +1,14 @@
 # Andrea Tiberti
-Senior AI Engineer | Industrial AI, Edge Computing & Robotics  
-Brescia, Italy  ·  +39 392 450 2377  ·  [a.tiberti31@gmail.com](mailto:a.tiberti31@gmail.com)  ·  [LinkedIn](https://www.linkedin.com/in/andrea-tiberti-96b191193/)  ·  [GitHub / Tibe31](https://github.com/Tibe31)  
+Senior Software & AI Engineer | Industrial Computer Vision, Edge AI & Robotics  
+Brescia, Italy  ·  +39 392 450 2377  ·  [a.tiberti31@gmail.com](mailto:a.tiberti31@gmail.com)  
+[Portfolio · tibe31.github.io](https://tibe31.github.io/)  ·  [LinkedIn](https://www.linkedin.com/in/andrea-tiberti-96b191193/)  ·  [GitHub / Tibe31](https://github.com/Tibe31)  
 **Available from January 2027** for part-time, fully remote freelance work worldwide.
 
 ## Professional summary
 
-I’m a **senior AI and software engineer** with 7+ years of experience building real-time industrial systems. At Imago, I started experimenting with deep learning to solve inspection tasks beyond the reach of classical machine vision. I turned those experiments into the C#/.NET framework now used in **every AI vision application at Imago**, opening new markets and enabling **25+ industrial applications**.
+I’m a **senior software engineer** with 7+ years of experience in industrial automation and applied AI. While designing real-time C#/.NET systems at Imago, I began experimenting with deep learning to solve inspection tasks beyond the reach of classical machine vision. I turned those experiments into the framework behind **every AI vision application at Imago**, opening new markets and enabling **25+ industrial applications**.
 
-I co-founded the AI team, set its technical direction and lead projects from customer requirements through commissioning. I’m now applying my experience in perception and real-time software to **robot learning and control**, working with a physical robot arm and a simulated humanoid.
+I co-founded the AI team, set its technical direction and lead projects from customer requirements through commissioning. My current focus is **Physical AI**. I’ve trained a physical robot arm to pick and place objects and a simulated humanoid to walk.
 
 **Selected results**  
 **40+** production systems · **€150k+** in licensing costs avoided · **Up to 30×** faster CPU inference · Deployment preparation cut from **about two days to two hours**
@@ -38,7 +39,7 @@ I co-founded the AI team, set its technical direction and lead projects from cus
 - Designed and delivered **40+ industrial systems** for 24/7 operation, from standalone applications to distributed, multi-station systems. Used the latest .NET releases and wrote modular C# code that other engineers could maintain and extend.
 - Developed Imago’s first deep learning vision algorithms in Python and brought preprocessing, inference and postprocessing into .NET using ONNX Runtime, OpenVINO and PaddleOCR.
 - Designed a modular framework using SOLID principles, inheritance and polymorphism. Imago adopted it as its AI vision standard in 2023. Engineers can now integrate an inspection with **one line of project-specific code**.
-- Integrated my AI vision framework into the production software. Reusing it across installations at no additional license cost saved Imago **over €150,000 in licensing fees for third-party vision libraries**.
+- Replaced a licensed third-party vision library with the framework I developed, saving **over €150,000 in license fees** across deployed systems.
 
 ### Independent contractor | Computer Vision Engineer
 *Brescia, Italy · 2023 – 2024*
@@ -59,7 +60,10 @@ Developed C# automation tools and a Blazor/Azure platform for internal workflows
 - **Robotics** — MuJoCo, mjlab, LeRobot, PPO, imitation learning (ACT), inverse kinematics, PD control, DDS.
 - **Edge AI & MLOps** — ONNX Runtime, OpenVINO, TensorRT, INT8/FP16, Jetson, Git, DVC, Docker, CI/CD, model versioning, Modbus, OPC UA.
 
-**Additional projects** — [Vision CLI](https://github.com/Tibe31/vision-cli) for training and edge deployment · [Argo Panopte](https://github.com/Tibe31/argo-panopte) for camera-based visual assistance with speech output.
+## Computer vision & multimodal AI projects
+
+- **[Vision CLI](https://github.com/Tibe31/vision-cli)** — Built a command-line tool for labeling images, training and evaluating computer vision models, and exporting them for edge deployment.
+- **[Argo Panopte](https://github.com/Tibe31/argo-panopte)** — Built a camera-based assistant that uses a configurable vision-language model to answer questions aloud.
 
 ## Education & credentials
 **MSc in Computer Engineering, 110/110 cum laude**  ·  University of Brescia  

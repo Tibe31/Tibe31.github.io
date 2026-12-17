@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Andrea Tiberti — Senior AI Engineer · Robotics & Industrial AI</title>
-<meta name="description" content="Andrea Tiberti, senior AI and software engineer in Brescia, Italy. Humanoid locomotion, robot learning, computer vision and industrial edge AI.">
+<title>Andrea Tiberti — Senior Software &amp; AI Engineer · Computer Vision and Robotics</title>
+<meta name="description" content="Andrea Tiberti, senior software and AI engineer in Brescia, Italy. Industrial automation, applied computer vision, edge inference and robot learning.">
 <link rel="icon" href="assets/at.svg">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -12,18 +12,18 @@
 <svg class="defs" aria-hidden="true"><symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol><symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol></svg>
 <header><div class="wrap bar">
 <a class="brand" href="#top" aria-label="Andrea Tiberti home">AT<span>.</span></a>
-<nav aria-label="Main"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
-<a class="download" href="Andrea_Tiberti_Robotics.md" download title="Download Robotics CV in Markdown"><svg><use href="#download"/></svg><span>Download </span>CV</a>
+<nav aria-label="Main"><a href="#path">Path</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<a class="download" href="Andrea_Tiberti_Robotics.md" download title="Download CV in Markdown"><svg><use href="#download"/></svg><span>Download </span>CV</a>
 </div></header>
 <main>
 <div class="hero wrap">
 <div class="intro">
 <div class="eyebrow"><i></i> Brescia, Italy <b>/</b> Remote worldwide</div>
 <h1>Andrea<br>Tiberti<span>.</span></h1>
-</div><section class="about"><p class="role">Senior AI Engineer</p>
-<p class="bio">I started experimenting with deep learning when our vision software couldn’t solve certain inspection tasks. Those experiments grew into the framework behind every AI vision system at Imago.</p>
-<p class="bio">Now I’m exploring how robots learn to move, from a physical arm picking up a block to a simulated humanoid keeping its balance.</p>
-<div class="actions"><a href="#work" class="button">View projects <svg class="down"><use href="#arrow"/></svg></a><a href="#contact">Get in touch <svg class="up"><use href="#arrow"/></svg></a></div>
+</div><section class="about"><p class="role">Senior Software &amp; AI Engineer</p>
+<p class="bio">I started out building real-time software for industrial automation. At Imago, my experiments with deep learning grew into the framework behind every AI vision application we ship.</p>
+<p class="bio">I co-founded our AI team and now lead its technical work. My latest focus is physical AI, from teaching a robot arm to pick up objects to studying how a simulated humanoid keeps its balance.</p>
+<div class="actions"><a href="#path" class="button">See my path <svg class="down"><use href="#arrow"/></svg></a><a href="#contact">Get in touch <svg class="up"><use href="#arrow"/></svg></a></div>
 </section>
 </div>
 <dl class="wrap numbers">
@@ -32,6 +32,26 @@
 <div><dt>Peak CPU inference speedup</dt><dd>30<span>×</span></dd></div>
 <div><dt>Licensing costs avoided</dt><dd>€150k<span>+</span></dd></div>
 </dl>
+<section class="wrap section" id="path">
+<div class="eyebrow"><i></i> From software engineering to physical AI</div>
+<h2>My path<span>.</span></h2>
+<div class="projects path">
+<article>
+  <small>01 &nbsp; / &nbsp; Software engineering</small>
+  <h3>Industrial software</h3>
+  <p>I’ve delivered 40+ industrial systems, from standalone inspection machines to distributed applications. I use the latest .NET releases and write modular C# code that other engineers can maintain and extend.</p>
+</article>
+<article>
+  <small>02 &nbsp; / &nbsp; Applied computer vision</small>
+  <h3>Deep learning in production</h3>
+  <p>I brought deep learning models from Python into our .NET applications. The framework made 25+ new industrial applications possible and opened markets that classical vision alone couldn’t serve.</p>
+</article>
+<article>
+  <small>03 &nbsp; / &nbsp; Physical AI</small>
+  <h3>Robot learning and control</h3>
+  <p>I trained an ACT policy on about 50 demonstrations to teach a physical SO-ARM101 arm to pick up a block. In MuJoCo, I used reinforcement learning to train a Unitree R1 humanoid to walk.</p>
+</article>
+</div></section>
 <section class="wrap section" id="work">
 <div class="eyebrow"><i></i> Public repositories</div>
 <h2>Selected projects<span>.</span></h2>
@@ -39,19 +59,19 @@
 <article>
   <small>01 &nbsp; / &nbsp; Humanoid locomotion</small>
   <h3>Unitree R1 Experiments</h3>
-  <p>I trained a walking policy with PPO and tested how a simulated humanoid balances while waving, carrying extra weight or responding to delayed commands.</p>
+  <p>Can a walking robot wave without losing its balance? I tested a PPO policy in MuJoCo under different command delays, wrist loads and motor settings.</p>
   <a href="https://github.com/Tibe31/unitree-r1-experiments" aria-label="View Unitree R1 Experiments on GitHub">GitHub <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
 </article>
 <article>
   <small>02 &nbsp; / &nbsp; Robotics lab</small>
   <h3>Kinetica</h3>
-  <p>I built an interactive 3D lab to trace a robot’s movement from sensor readings to motor commands and explore how control policies learn.</p>
+  <p>An interactive 3D lab where you can replay simulated walks, inspect joint torques and see how delays affect a robot’s movements.</p>
   <a href="https://github.com/Tibe31/kinetica" aria-label="View Kinetica on GitHub">GitHub <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
 </article>
 <article>
   <small>03 &nbsp; / &nbsp; Physical hardware</small>
   <h3>SO-101 MCP</h3>
-  <p>After training a physical arm to pick and place a block, I built an MCP server that lets AI assistants control its joints and gripper through LeRobot.</p>
+  <p>An MCP server lets AI assistants read joint positions and move the physical arm through LeRobot. It checks each command against limits derived from the arm’s calibration.</p>
   <a href="https://github.com/Tibe31/so101-mcp" aria-label="View SO-101 MCP on GitHub">GitHub <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
 </article>
 <article>
@@ -63,7 +83,7 @@
 <article>
   <small>05 &nbsp; / &nbsp; Computer vision</small>
   <h3>Vision CLI</h3>
-  <p>A command-line tool for labeling images, training and evaluating vision models, and exporting them for deployment on edge devices.</p>
+  <p>One command-line workflow for image classification, object detection, instance segmentation and anomaly detection, from labeling data to exporting models for edge devices.</p>
   <a href="https://github.com/Tibe31/vision-cli" aria-label="View Vision CLI on GitHub">GitHub <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
 </article>
 <article>
@@ -75,10 +95,10 @@
 </div></section>
 <section class="experience" id="experience"><div class="wrap section">
 <div class="eyebrow"><i></i> Background</div><h2>Experience<span>.</span></h2>
-<div class="job"><small>2024 — Present</small><div><h3>Senior AI Engineer · Imago</h3><p>I co-founded the AI team and set its R&amp;D priorities. I reduced CPU inference from 90–100 ms to 3–4 ms per frame and built a Jetson Orin NX inspection system that analyzes about 41 frames per second.</p></div></div>
-<div class="job"><small>2023 — 2024</small><div><h3>Independent Computer Vision Engineer</h3><p>I developed an embedded counting system from camera selection to deployment. An equipment manufacturer acquired the product and adopted it across its product lines.</p></div></div>
-<div class="job"><small>2020 — 2023</small><div><h3>Software Engineer · Imago</h3><p>I designed industrial applications using the latest .NET releases, with an emphasis on clean, modular code that other engineers could maintain and extend.</p><p>I built and integrated Imago’s in-house AI vision framework. By reusing it across installations, Imago avoided over €150,000 in licensing fees for third-party vision libraries.</p></div></div>
-<div class="job"><small>2019 — 2020</small><div><h3>Software Engineer · Turboden</h3><p>I developed automation tools and a Blazor/Azure platform for internal workflows.</p></div></div>
+<div class="job"><small>2024 — Present</small><div><h3>Senior AI Engineer · Imago</h3><p>I co-founded the AI team and set its R&amp;D priorities, architecture and deployment standards, and I lead customer projects through commissioning. I reduced CPU inference from 90–100 ms to 3–4 ms per frame and built a Jetson Orin NX inspection system that analyzes about 41 frames per second.</p><p>I also lead the team’s research into physical AI and LLMs.</p></div></div>
+<div class="job"><small>2023 — 2024</small><div><h3>Independent Computer Vision Engineer</h3><p>I developed an embedded counting system from camera selection to deployment on a Jetson Orin Nano, serving live counts to PLCs over Modbus. An equipment manufacturer acquired the product and adopted it across its product lines.</p></div></div>
+<div class="job"><small>2020 — 2023</small><div><h3>Software Engineer · Imago</h3><p>I designed industrial automation software and built Imago’s modular AI vision framework. Engineers can now add an inspection with one line of project-specific code.</p><p>Replacing a licensed third-party vision library with my framework saved Imago over €150,000 in license fees across installations.</p></div></div>
+<div class="job"><small>2019 — 2020</small><div><h3>Software Engineer · Turboden</h3><p>I developed C#/.NET automation tools and a Blazor/Azure platform for internal workflows.</p></div></div>
 <div class="job"><small>Education</small><div><h3>University of Brescia</h3><p>MSc in Computer Engineering, 110/110 cum laude · Licensed professional engineer in Italy.</p></div></div>
 </div></section>
 <section class="wrap section" id="contact"><div class="eyebrow"><i></i> Contact</div>
