@@ -51,7 +51,7 @@ _Computer vision software company serving industrial and biomedical manufacturin
 - Designed, built and delivered a **real-time embedded tracking and counting system** as the sole engineer. An equipment manufacturer acquired the product and adopted it across its product lines.
 - Personally handled the full model lifecycle, from hardware selection and custom dataset labeling to model training and fine-tuning.
 - Built an asynchronous Python core with YOLO detection (PyTorch) and SORT/DeepSORT tracking. Optimized inference with TensorRT on **NVIDIA Jetson Orin Nano**, achieving **30 FPS and 99% accuracy** in production.
-- Implemented automatic self-diagnostics and made live counts and diagnostic results available to PLCs over **Modbus TCP/RTU**. Implemented logging, automatic startup and crash recovery for unattended 24/7 operation.
+- Built automatic self-diagnostics and exposed live counts and diagnostic results to PLCs over **Modbus TCP/RTU**. Added logging, automatic startup and crash recovery for unattended 24/7 operation.
 
 ### Turboden S.p.A. | Software Engineer
 *Brescia, Italy · Sep 2019 – May 2020*
