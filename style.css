@@ -45,7 +45,6 @@ dt{letter-spacing:.02em;color:var(--muted);margin-top:8px}
 .section{padding:90px 0}
 h2{font-size:clamp(44px,5vw,78px);letter-spacing:-.075em;line-height:1.06;margin:14px 0 36px}
 .projects{display:grid;grid-template-columns:repeat(2,1fr);column-gap:5%}
-.projects.path{grid-template-columns:repeat(3,1fr);column-gap:4%}
 article{position:relative;display:flex;flex-direction:column;align-items:flex-start;border-top:1px solid var(--line);padding:30px 0 34px}
 article small{color:var(--muted);margin-bottom:12px}
 h3{font-size:clamp(24px,2vw,34px);letter-spacing:-.05em}
@@ -57,7 +56,7 @@ article a svg{color:#c7380e;transition:transform .2s}
 article:hover a svg{transform:translate(3px,-3px) rotate(-45deg)}
 article:hover{border-color:var(--accent)}
 .experience{background:#eeefea}
-.job{display:grid;grid-template-columns:32% auto;border-top:1px solid #cccdc7;padding:28px 0}
+.job{display:grid;grid-template-columns:32% auto;border-top:1px solid #cccdc7;padding:20px 0}
 .job small{margin-top:6px}
 footer{padding:22px 0;border-top:1px solid var(--line);font-size:14px;gap:18px;flex-wrap:wrap}
 @media(max-width:950px){
@@ -70,7 +69,7 @@ h1{font-size:9.9vw}
 .bar{height:66px}.brand{font-size:29px}
 nav{gap:16px;font-size:13px;margin:0}
 .download{padding:8px 10px;font-size:13px}.download span{display:none}.download svg{margin:0;width:15px}
-.hero,.projects,.projects.path,.job{grid-template-columns:1fr}
+.hero,.projects,.job{grid-template-columns:1fr}
 .hero{padding:46px 0;gap:32px}
 h1{font-size:clamp(76px,17vw,102px);margin:24px 0 20px}
 .role{font-size:26px}p.bio{width:100%;font-size:17px}
