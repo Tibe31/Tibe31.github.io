@@ -6,11 +6,13 @@ Freelance · Open to part-time, fully remote collaborations worldwide.
 
 ## Professional summary
 
-I’m a **senior AI engineer with 7+ years in industrial software and applied AI**. As a senior software engineer, I designed real-time C#/.NET systems for industrial automation. I then brought deep learning into production, from training models in Python to optimizing inference on industrial CPUs and NVIDIA Jetson devices.
+I’m a **Senior AI Engineer with 7+ years of experience in industrial software and applied AI**, with a strong background in software engineering and C#/.NET solution architecture.
 
-At Imago, I turned my own deep learning experiments into the framework behind **every AI vision system the company has sold since 2023**. It opened new markets and enabled **25+ industrial applications** beyond the reach of classical machine vision. I co-founded the AI team and set its technical direction.
+At Imago, I leveraged my experience designing complex, high-performance industrial applications to bring deep learning into production. What started as a personal initiative and experimentation evolved into a modular, extensible AI framework that became the foundation of **every AI-based machine vision system the company has sold since 2023**.
 
-My current focus is **Physical AI**. I’ve trained a physical robot arm to pick and place objects and a simulated humanoid to walk.
+This enabled **25+ previously unfeasible industrial applications**, opened new markets and led to the creation of a dedicated AI team, which I co-founded and technically led, defining its R&D priorities, software architecture and deployment standards.
+
+I’m now extending my expertise into **Physical AI and robotics**, combining software engineering, computer vision and machine learning with hands-on experience in robotic manipulation, imitation learning and humanoid locomotion in simulation.
 
 **Selected results**  
 **5x average throughput** | **Up to 30x faster CPU inference** | **40+ production deployments** | **EUR 150k+ in license savings** | **mAP@50 > 0.95** after quantization | Deployment time reduced from **about two days to two hours**
